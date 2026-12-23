@@ -11,11 +11,11 @@
 ## Part 1: Observed Values (from `python benchmark.py`) — 1 Point
 
 <!-- Do NOT rename the keys on the left of '='; replace TODO with exact values -->
-- `bad_fibonacci_calls` = 21,891
-- `good_fibonacci_calls` = 21  (0.021 ms)
-- `linear_sum_max_depth` = 257  (total calls = 257)
-- `binary_sum_max_depth` = 9  (total calls = 511)
-- `reverse_recursive_result` = RecursionError (needs ~1200 stack frames)
+- `bad_fibonacci_calls` = 35421
+- `good_fibonacci_calls` = 21
+- `linear_sum_max_depth` = 257
+- `binary_sum_max_depth` = 9
+- `reverse_recursive_result` = RecursionError
 
 ---
 
