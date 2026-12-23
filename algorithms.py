@@ -60,9 +60,10 @@ def total_file_size(node: dict[str, Any], ext: str | None = None) -> int:
       if ext is None or node["name"].endswith(ext):
         return node["size"]
       return 0
+    
     total = node["size"] if ext is None else 0
-    for chile in node.get("children", []):
-      total =+ total_file_size(chile, ext)
+    for child in node.get("children", []):
+      total += total_file_size(child, ext)
     return total
 
 
